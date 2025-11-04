@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Kors | Luxury Handbags</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fafafa;
+      color: #222;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      padding: 20px 80px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .navbar h1 {
+      color: #1a1a1a;
+      font-size: 1.6rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 40px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #b99b6b;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 100px;
+    }
+
+    /* Home Section */
+    #home {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 50px;
+    }
+
+    .hero {
+      max-width: 900px;
+    }
+
+    .hero h2 {
+      font-size: 2.4rem;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      color: #666;
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .feature-box {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 260px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-box h4 {
+      color: #1a1a1a;
+      margin-bottom: 10px;
+    }
+
+    .feature-box p {
+      color: #666;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    /* Collection Section */
+    #collection {
+      background: #fff;
+      border-top: 1px solid #eee;
+    }
+
+    .collection-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .collection-header h2 {
+      font-size: 2rem;
+      color: #1a1a1a;
+      margin-bottom: 10px;
+    }
+
+    .collection-header p {
+      color: #666;
+      font-size: 1rem;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+    }
+
+    .collection-card {
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+
+    .collection-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .collection-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .collection-card h3 {
+      font-size: 1.2rem;
+      margin: 10px 0;
+      color: #222;
+    }
+
+    .collection-card p {
+      color: #666;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 1.1rem;
+      color: #1a1a1a;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .buy-btn {
+      display: inline-block;
+      padding: 10px 25px;
+      background: #1a1a1a;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      transition: background 0.3s;
+    }
+
+    .buy-btn:hover {
+      background: #333;
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 30px;
+      }
+
+      section {
+        padding: 50px 30px;
+      }
+
+      .features {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <h1>Michael Kors</h1>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+    </div>
+  </nav>
+
+  <section id="home">
+    <div class="hero">
+      <h2>Luxury. Timeless. Iconic.</h2>
+      <p>Discover the new era of elegance with Michael Kors handbags — crafted with premium materials, attention to detail, and designed for those who love to stand out effortlessly.</p>
+      <img src="assets/Home page model.jpg" alt="Michael Kors Showcase">
+    </div>
+
+    <div class="features">
+      <div class="feature-box">
+        <h4>Premium Leather</h4>
+        <p>Each bag is made from the finest quality leather, designed to age beautifully over time.</p>
+      </div>
+      <div class="feature-box">
+        <h4>Signature Craftsmanship</h4>
+        <p>Handcrafted precision with metal detailing and elegant stitching for long-lasting luxury.</p>
+      </div>
+      <div class="feature-box">
+        <h4>Modern Versatility</h4>
+        <p>From office to evening, each collection balances functionality with high-end fashion.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="collection-header">
+      <h2>Our Collection</h2>
+      <p>Explore our latest designer handbags — where sophistication meets everyday elegance.</p>
+    </div>
+
+    <div class="collection-grid">
+      <div class="collection-card">
+        <img src="assets/Handbag 1.jpeg" alt="Mercer Gallery Bag">
+        <h3>Mercer Gallery Bag</h3>
+        <p>A structured tote crafted from premium pebbled leather. Features a spacious interior with a detachable strap for versatile styling.</p>
+        <div class="price">$298.00</div>
+        <a href="https://www.michaelkors.com" class="buy-btn">Shop Now</a>
+      </div>
+
+      <div class="collection-card">
+        <img src="assets/Handbag 2.jpeg" alt="SoHo Legacy">
+        <h3>SoHo Legacy</h3>
+        <p>Iconic quilted leather with chain-link details. Designed to complement both casual and formal looks.</p>
+        <div class="price">$348.00</div>
+        <a href="https://www.michaelkors.com" class="buy-btn">Shop Now</a>
+      </div>
+
+      <div class="collection-card">
+        <img src="assets/Handbag 3.jpeg" alt="Hamilton Legacy">
+        <h3>Hamilton Legacy</h3>
+        <p>Elegant structure with signature MK lock detail. Crafted in smooth leather for lasting sophistication.</p>
+        <div class="price">$378.00</div>
+        <a href="https://www.michaelkors.com" class="buy-btn">Shop Now</a>
+      </div>
+
+      <div class="collection-card">
+        <img src="assets/Handbag 4.jpeg" alt="Bedford Legacy">
+        <h3>Bedford Legacy</h3>
+        <p>Timeless design made from Saffiano leather, featuring gold-tone hardware and refined details.</p>
+        <div class="price">$398.00</div>
+        <a href="https://www.michaelkors.com" class="buy-btn">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Michael Kors. All rights reserved.</p>
+  </footer>
+</body>
+</html>
